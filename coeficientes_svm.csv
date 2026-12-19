@@ -1,0 +1,10 @@
+caracteristica,min_entrenamiento,max_entrenamiento,w
+ln Desv. F0 vocales,0.3193535305,4.25057762,-4.711501197
+ln Desv. F0 silabas,1.178822858,4.234742314,11.22213378
+ln Jitter vocales,-6.131569006,-3.163499363,1.211296324
+HNR vocales,8.773321648,30.44305649,-10.13061135
+Duracion vocal,2.736,35.888,-9.722232141
+Irregularidad silabas,0.07245912296,1.015623899,11.41618591
+wb,,,0.4737395159
+platt_a,,,0.3202150858
+pivotes,CT064,PZ068,PZ095

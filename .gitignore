@@ -1,0 +1,5 @@
+# Dataset files (VOC-ALS) - do not upload
+vocales/
+*.wav
+*.xlsx
+caracteristicas_ELA.csv
